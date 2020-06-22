@@ -4,6 +4,9 @@ For example, if I am building a mobile app to improve maternal health in India, 
 
 2.	Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. 
 
+The users we are targeting 
+
+
 For example, this sport solution is for John. John works on Wall Street and owns an iPhone. He earns more than $200,000 a year + bonus. He goes to 2-3 games a year and invites friends at home to watch the other games. He loves baseball and would love to use a fan app that permits him to stay in touch with his favorite team.
 
 3.	What are the major features of the solution? List the features.
