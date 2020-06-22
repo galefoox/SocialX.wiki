@@ -1,6 +1,6 @@
 1.	What is/are the problem/s you want to solve? Please provide background based on research. 
 
-For example, if I am building a mobile app to improve maternal health in India, I will need to know how many mothers are dying due to pregnancy and how many children under 2 are dying in India. 
+The COVID-19 Pandemic has changed life as we know it forever. SocialX aims to take the guessing out of our new "normal" everyday life by providing users with a map displaying the concentration of people within a certain area. This would allow for users to make decisions on how exposed they are willing to be before moving from place to place. 
 
 2.	Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. 
 
