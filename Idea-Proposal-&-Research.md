@@ -4,14 +4,14 @@ The COVID-19 Pandemic has changed life as we know it forever. SocialX aims to ta
 
 2.	Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. 
 
-The users we are targeting 
+The users we are targeting are specific to any human being in fear of crowded areas as a result of the COVID-19 Pandemic. The only requirement being they have an active data connection and a smartphone capable of using the application. There is no specific persona - this can be used by anyone who is curious and desires information pertaining to populated areas. Considering the COVID-19 Pandemic affects those of ages 50+ mostly, this solution could be for "Nancy." Nancy is a 60 year old woman who lives in Manhattan and owns an Android. She must grocery shop for her family and manage her family owned restaurant. She would like to know which of the several grocery shops around her are the least crowded and if her restaurant is crowded in order for her to come in and take care of business. Phase 2 of reopening has begun and Nancy plans to go to the hair salon at 12:00 pm. She checks the application and soon finds out the hair salon is packed! She waits about an hour, checks the application, and finds out a sufficient amount of people have left - Nancy can now enjoy her trip to the hair salon. 
 
-
-For example, this sport solution is for John. John works on Wall Street and owns an iPhone. He earns more than $200,000 a year + bonus. He goes to 2-3 games a year and invites friends at home to watch the other games. He loves baseball and would love to use a fan app that permits him to stay in touch with his favorite team.
 
 3.	What are the major features of the solution? List the features.
 
 4.	How is this solution unique? How does it relate to existing solutions on the market? What are 3 solutions similar or related to what you want to do in the Google Play Store. Do the research and know that you are probably not reinventing the wheel!
+
+This solution is unique considering it stemmed from the COVID-19 Pandemic. After doing research and searching Application Stores, there are not many applications that do what SocialX does. 
 
 5.	What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
 
