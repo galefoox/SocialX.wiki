@@ -9,6 +9,8 @@ The users we are targeting are specific to any human being in fear of crowded ar
 
 3.	What are the major features of the solution? List the features.
 
+The solution focuses on ease of use with the need of minimal user interaction. The reasoning behind this is for older users to be able to get the most value out of the app while allowing those more technically advanced to get the information they need lightening quick. This would translate to large material UI buttons and easy to access pages and menus. The app would make use of the Google Maps API with a graphical overlay indicating the intensity of crowd in a particular area. The app relies on the location data of other users and is heavily community centric . It is a platform where each user's data is respected and transmitted to each other for the mutual good of everyone.
+
 4.	How is this solution unique? How does it relate to existing solutions on the market? What are 3 solutions similar or related to what you want to do in the Google Play Store. Do the research and know that you are probably not reinventing the wheel!
 
 This solution is unique considering it stemmed from the COVID-19 Pandemic. After doing research and searching Application Stores, there are not many applications that do what SocialX does. 
