@@ -17,4 +17,4 @@ This solution is unique considering it stemmed from the COVID-19 Pandemic. After
 
 5.	What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
 
- This app will make use of the Google Map's API to display a map over which a graphical overlay will indicate the level of crowd at a particular location. [Link to Maps API](https://developers.google.com/maps/documentation/javascript/tutorial?_gac=1.124519800.1592862847.CjwKCAjwrcH3BRApEiwAxjdPTQnRUtQjBDrTLEHp9gLUv1GlaGUh9M3GBTzGZbhioNt9zd5UXT8Q2BoCxU0QAvD_BwE&_ga=2.88326877.710302209.1592862809-205448785.1592862809).
+ This app will make use of the Google Map's API to display a map over which a graphical overlay will indicate the level of crowd at a particular location. [Link to Maps API](https://developers.google.com/maps/documentation/javascript/tutorial?_gac=1.124519800.1592862847.CjwKCAjwrcH3BRApEiwAxjdPTQnRUtQjBDrTLEHp9gLUv1GlaGUh9M3GBTzGZbhioNt9zd5UXT8Q2BoCxU0QAvD_BwE&_ga=2.88326877.710302209.1592862809-205448785.1592862809). We will be using Android Studio to implement the idea and transform it from a Pen-and-paper design to a fully functioning prototype. 
