@@ -13,7 +13,7 @@ The solution focuses on ease of use with the need of minimal user interaction. T
 
 4.	How is this solution unique? How does it relate to existing solutions on the market? What are 3 solutions similar or related to what you want to do in the Google Play Store. Do the research and know that you are probably not reinventing the wheel!
 
-This solution is unique considering it stemmed from the COVID-19 Pandemic. After doing research and searching Application Stores, there are not many applications that do what SocialX does. 
+This solution is unique considering it stemmed from the COVID-19 Pandemic. After doing research and searching Application Stores, there are no applications (that we have found) that specifically uses location to determine crowds in public locations. Most applications found pertained specifically to nightlife - finding the busiest bars/nightclubs. Some of those included Vizzy - Nightlife, NightApp: Nightlife, Foxity, etc. There are website I have come across that act similar to SocialX. Some of the websites include 'isitpacked.com' and 'spaceout.gov.sg.' The website 'isitpacked.com' was not extremely user friendly especially for someone who is not tech-savy and that is a goal for SocialX. It also does not have a wide range of locations. It only includes 2 national parks, 3 zoos, 18 Costco stores, and a few more filters. The website 'spaceout.gov.sg' is more closely related to SocialX although it is Singapore specific. It stemmed from COVID-19 and, by location, determines if an area is crowded or not. SocialX plans to be a user-friendly application for most ages providing sufficient information for numerous locations.  
 
 5.	What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
 
