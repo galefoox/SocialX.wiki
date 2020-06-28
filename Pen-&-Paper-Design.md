@@ -1,1 +1,1 @@
-![Design](https://imgur.com/q3HuLQR)
+SocialX Pen & Paper Design.jpg
