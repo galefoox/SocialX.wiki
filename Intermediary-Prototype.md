@@ -1,1 +1,7 @@
-![](https://imgur.com/a/tqn9OP6)
+#1: 
+
+https://imgur.com/Rj7DoId
+
+#2:
+
+https://imgur.com/uUKVpj0
