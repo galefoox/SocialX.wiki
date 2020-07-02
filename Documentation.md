@@ -57,3 +57,26 @@ https://developers.google.com/nearby/messages/overview //used to find nearby pla
 4. Implemented GoogleApiClient to be able to integrate Google Play Services.
 5. Implemented Bitmapped images used for the icons in the user interface
 
+
+Gal Foox 
+Karl Eshwer
+Documentation 4: SocialX
+ 
+References:
+Uri - https://stackoverflow.com/questions/17467776/what-is-uri-parse-in-android
+“Uniform Resource Identifier (URI) is a string of characters used to identify a resource.A URI identifies a resource either by location, or a name, or both. Such identification enables interaction with representations of the resource over a network, typically the World Wide Web, using specific protocols. ex- a URL is a URI. * What is Uri.parse()* it does not 'parse'but it actually creates a Uri object, using the string passed to it and the string is hidden from the user. Now the question is what does the Uri object do?? So the URI object is an immutable reference to a URI which we can use to refer to resources”
+//---
+https://developers.google.com/places/web-service/photos
+https://www.youtube.com/watch?v=t2BYThHlk3k
+https://developers.google.com/places/web-service/details
+This is documentation about Place Photos (part of the Places API) / Place Details (allows return of specific details about location - address, phone number, etc.)
+//---
+https://guides.codepath.com/android/Displaying-Images-with-the-Picasso-Library
+https://www.journaldev.com/13759/android-picasso-tutorial
+Tips on Picasso Library and how to implement
+//---
+1. Continuation - Implemented Google Places API: Place Photos: to retrieve pictures of nearby places from Google's database
+2. Implemented Picasso Library - to download and cache images from Google Places Api Place Photos 
+3. Implemented Google Places API: Place Details: to retrieve information regarding nearby Places (place name, hours, rating, address)
+
+
